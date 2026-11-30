@@ -32,7 +32,7 @@ permissions:
 jobs:
   validate:
     name: Validate PowerShell profile
-    uses: redjax/PipelineTemplates/.github/workflows/validate-powershell.yml@main
+    uses: redjax/PipelineTemplates/.github/workflows/validate-powershell.yml@bfc4d6e381bc15eed79b06c0b9e6fe7713113d3b # main
     with:
       ## Use the same branch for shared scripts and fallback settings.
       templates-ref: main
