@@ -16,7 +16,7 @@ permissions:
 jobs:
   lint:
     name: Lint PowerShell profile
-    uses: redjax/PipelineTemplates/.github/workflows/powershell-lint.yml@main
+    uses: redjax/PipelineTemplates/.github/workflows/powershell-lint.yml@7f0da5412857c5b69805048f7d36d72021993320 # main
     with:
       templates-ref: main
 
